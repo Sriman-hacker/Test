@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update this URL when connecting a custom domain in production.
+Sitemap: https://d-harikesavan-portfolio.vercel.app/sitemap.xml
